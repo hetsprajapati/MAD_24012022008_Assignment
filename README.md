@@ -43,7 +43,7 @@ An Android application designed to spread awareness about water conservation and
 - **UI/UX:** Material Design Components  
 
 ---
-
+```
 /app
 ├── java/
 │ ├── activities/
@@ -57,8 +57,9 @@ An Android application designed to spread awareness about water conservation and
 ├── drawable/
 ├── values/
 └── mipmap/
-
+```
 ---
+
 
 ## 🚀 How to Run the Project
 
