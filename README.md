@@ -38,7 +38,7 @@ An Android application designed to spread awareness about water conservation and
 
 - **Language:** Java / Kotlin  
 - **IDE:** Android Studio  
-- **Architecture:** MVVM / MVC (as per project implementation)  
+- **Architecture:** The app uses basic Activities, Fragments, and XML layouts to implement the core features.
 - **Database:** SQLite / Room Database  
 - **UI/UX:** Material Design Components  
 
