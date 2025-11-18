@@ -73,8 +73,6 @@ An Android application designed to spread awareness about water conservation and
 4. Connect an emulator or physical device
 5. Run the project
 
-)
-
 📜 License
 
 This project is developed as part of the Mobile Application Development Assignment.
